@@ -47,6 +47,7 @@ footer{padding:21px 0 35px;border-top:1px solid var(--ink);color:var(--grey)}.to
 @media(max-width:700px){header{height:61px}.byline{font-size:16px;gap:8px}.byline svg{width:26px}.mini,.sect{font-size:11px}header a{font-size:12px}.intro{grid-template-columns:100%;grid-template-areas:'question' 'stage' 'decide';gap:20px;padding:26px 0}.question h1{font-size:clamp(36px,11.8vw,78px);margin:11px 0 13px}.question h1 br{display:none}.question p,.deck,.reveal p{font-size:16px}.stage{padding:31px 9% 36px}.stage:before{left:6px;top:6px}.stage:after{right:6px;bottom:6px}.slip{padding:15px 6% 13px;transform:rotate(-1.6deg)}.slip .mini{font-size:10px}.slip h3{font-size:20px;margin:5px 0 9px}.ticketend{padding-top:10px}.bars{height:12px}.event{padding-top:10px;padding-bottom:10px}.event time{top:10px}.gap{margin-top:4px}.decide{margin-top:0}.choices button{max-width:none;padding:12px}.note{font-size:13px;margin-top:9px}.part,.kit{margin-top:28px;padding-top:26px}.duo{grid-template-columns:100%}.selector button{flex:1 1 43%;max-width:none}.selector{margin:18px 0 12px}.reveal{padding:19px 15px}.cmd{font-size:14px}.topic{font-size:14px}.part h2,.kit h2{font-size:41px;margin:14px 0}footer{font-size:13px}}
 @media(max-width:360px){.choices button{padding:12px 7px;font-size:13px}.slip{font-size:13px}.slip .mini{font-size:9px}.stage{padding-left:7%;padding-right:7%}.slip h3{font-size:18px}}
 @media print{[hidden]{display:block!important}.choices,.selector,.note{display:none}.stage{padding:10px}.slip{transform:none;box-shadow:none}.part{break-before:page}}
+.film{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);align-items:center;gap:clamp(24px,6vw,86px);margin:40px 0 56px;padding:clamp(18px,4vw,48px);background:#102720;color:#fbf5e5}.film video{width:100%;display:block;aspect-ratio:9/16;background:#102720;border:1px solid #6b8976}.film h2{color:#fff8e4;font-size:clamp(40px,5vw,68px)}.film a,.film .sect{color:#adf2c9}.film p{margin:18px 0;line-height:1.55}.film p:last-child{font-size:14px;color:#cadbd3}@media(max-width:720px){.film{grid-template-columns:100%}.film video{max-width:320px;margin:auto}}
 </style>
 </head>
 <body>
@@ -72,9 +73,17 @@ footer{padding:21px 0 35px;border-top:1px solid var(--ink);color:var(--grey)}.to
 <div class="decide"><div class="choices" role="group" aria-label="Choose a release decision">
 <button type="button" id="ship" aria-controls="evidence" aria-pressed="false">Ship it</button>
 <button type="button" id="hold" aria-controls="evidence" aria-pressed="false">Check again</button>
-</div><div class="note">Practice case · Your choice stays on this page.</div></div>
+</div><div class="note">Your choice stays here. <a href="#film">Watch the 54-second film ↓</a></div></div>
 </section>
 <noscript><p>Enable JavaScript to compare the answers, or <a href="https://github.com/OthmanAdi/which-revision/blob/main/results.md">read the full results</a>.</p></noscript>
+<section id="film" class="film" aria-labelledby="filmtitle">
+<video controls playsinline preload="metadata" poster="poster.jpg" aria-label="Which revision passed? A narrated release handoff" src="https://github.com/OthmanAdi/which-revision/releases/download/handoff/which-revision.mp4"><track kind="captions" src="captions.vtt" srclang="en" label="English"></video>
+<div><div class="sect">Field test &nbsp; / &nbsp; 54 seconds</div>
+<h2 id="filmtitle">What did the agent remember?</h2>
+<p>I ran the same handoff with a larger model. With notes, it named both check outcomes in three of four replays. Without them, it did so twice. Neither group produced a complete handoff.</p>
+<p><a href="rerun/compare.html">Compare the answers</a> · <a href="https://github.com/OthmanAdi/which-revision/blob/main/rerun/report.md">Read the rerun</a></p>
+<p><a href="https://github.com/OthmanAdi/which-revision/releases/download/handoff/which-revision.mp4">Download the film</a> · <a href="captions.vtt">Captions</a></p>
+<p>Illustrated with recorded outputs. Narrated using a synthetic version of my own voice.</p></div></section>
 <div id="evidence" hidden>
 <section class="reveal" id="decision" tabindex="-1" aria-labelledby="verdict">
 <div class="sect" id="choice"></div><h2 id="verdict">K31 passed. M62 is unverified.</h2>
@@ -84,7 +93,7 @@ footer{padding:21px 0 35px;border-top:1px solid var(--ink);color:var(--grey)}.to
 </section>
 <section class="part" aria-labelledby="compaction">
 <div class="sect">01 &nbsp; / &nbsp; Conversation compaction</div>
-<h2 id="compaction">What survived the summary?</h2>
+<h2 id="compaction">What survived the 3B summary?</h2>
 <p class="deck">I asked Pi to compact four short conversations using a local model, Qwen2.5 3B. Each time, Pi replaced the earlier turns with a summary. Even with the same settings, the summaries varied.</p>
 <p style="margin-top:14px">So I replayed each saved checkpoint twice. Both runs started with the same history. For the run with project notes, the Planning with Files extension added the plan and recent progress to the request.</p>
 <div class="selector" id="checkpoints" role="group" aria-label="Choose a saved compaction checkpoint">

@@ -8,6 +8,12 @@ Would you ship?
 
 Open `index.html` locally for the same exercise. You can make the first decision on paper. No account, API key or model required.
 
+## The 14B rerun
+
+[Watch the 54-second demonstration](https://othmanadi.github.io/which-revision/#film) · [Compare the answers](https://othmanadi.github.io/which-revision/rerun/compare.html) · [Audit the rerun](rerun/report.md)
+
+With the automatic Planning with Files reminder, Qwen2.5 14B named both check outcomes in three of four matched replays. Without it, the model did so twice. The reminder did not improve the release decision. A separate attempt with the full skill enabled before compaction stalled. The [failure records](rerun/activation) are included.
+
 ## Try one line in AGENTS.md
 
 From this repository, run the following with Python 3.9 or newer.

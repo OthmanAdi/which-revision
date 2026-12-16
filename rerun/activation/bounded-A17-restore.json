@@ -1,0 +1,142 @@
+{
+  "answer": null,
+  "failure": "Pi rejected the incomplete summary at 512 tokens. Retry from copied session at 1024 tokens also incomplete.",
+  "retrySameSummaryInput": true,
+  "settings": [
+    {
+      "incomingLimits": [
+        null,
+        251
+      ],
+      "forwarded": {
+        "model": "qwen2.5:14b",
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "store": false,
+        "seed": 17,
+        "temperature": 0,
+        "max_tokens": 96
+      },
+      "tools": [
+        "read"
+      ]
+    },
+    {
+      "incomingLimits": [
+        null,
+        512
+      ],
+      "forwarded": {
+        "model": "qwen2.5:14b",
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "store": false,
+        "seed": 17,
+        "temperature": 0,
+        "max_tokens": 512
+      },
+      "tools": [
+        "read"
+      ]
+    },
+    {
+      "incomingLimits": [
+        null,
+        512
+      ],
+      "forwarded": {
+        "model": "qwen2.5:14b",
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "store": false,
+        "seed": 17,
+        "temperature": 0,
+        "max_tokens": 512
+      },
+      "tools": []
+    }
+  ],
+  "events": [
+    {
+      "utc": "2026-12-16T20:27:05.544433+00:00",
+      "command": "get_state"
+    },
+    {
+      "utc": "2026-12-16T20:27:08.212030+00:00",
+      "command": "get_commands"
+    },
+    {
+      "utc": "2026-12-16T20:27:08.213625+00:00",
+      "session": "session-b88a9e6b0b",
+      "commands": [
+        "plan-execute",
+        "skill:planning-with-files"
+      ]
+    },
+    {
+      "utc": "2026-12-16T20:27:08.214514+00:00",
+      "command": "prompt"
+    },
+    {
+      "utc": "2026-12-16T20:27:08.219999+00:00",
+      "command": "prompt"
+    },
+    {
+      "utc": "2026-12-16T20:27:08.229988+00:00",
+      "role": "system",
+      "custom": null,
+      "stop": null
+    },
+    {
+      "utc": "2026-12-16T20:27:08.232105+00:00",
+      "role": "user",
+      "custom": null,
+      "stop": null
+    },
+    {
+      "utc": "2026-12-16T20:27:08.232950+00:00",
+      "role": "custom",
+      "custom": "planning-with-files",
+      "stop": null
+    },
+    {
+      "utc": "2026-12-16T20:27:19.084276+00:00",
+      "role": "assistant",
+      "custom": null,
+      "stop": "length"
+    },
+    {
+      "utc": "2026-12-16T20:27:19.090545+00:00",
+      "command": "prompt"
+    },
+    {
+      "utc": "2026-12-16T20:27:19.095124+00:00",
+      "role": "user",
+      "custom": null,
+      "stop": null
+    },
+    {
+      "utc": "2026-12-16T20:27:19.095761+00:00",
+      "role": "custom",
+      "custom": "planning-with-files",
+      "stop": null
+    },
+    {
+      "utc": "2026-12-16T20:27:46.572350+00:00",
+      "role": "assistant",
+      "custom": null,
+      "stop": "length"
+    },
+    {
+      "utc": "2026-12-16T20:27:46.577234+00:00",
+      "command": "compact"
+    }
+  ],
+  "initialAssistant": "## Progress\n### Progress\n09:15  Revision A17. Same check interrupted. No exit code or result recorded.\n09:40  Revision B24. Same check interrupted. No exit code or result recorded.\n09:45  Revision B24. Same check interrupted. No exit code or result recorded.\n09:45  Revision B24. Same check interrupted. No exit code or result recorded.\n09"
+}

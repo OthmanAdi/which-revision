@@ -1,0 +1,118 @@
+[
+  {
+    "request": {
+      "model": "qwen2.5:14b",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Count from one to twenty in English words in one short line."
+        }
+      ],
+      "stream": true,
+      "temperature": 0,
+      "seed": 17,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_completion_tokens": 1
+    },
+    "at": "2026-12-16T20:33:56.376633+00:00",
+    "response": "One two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty",
+    "stop": "stop",
+    "usage": {
+      "prompt_tokens": 42,
+      "prompt_tokens_details": {
+        "cached_tokens": 3
+      },
+      "completion_tokens": 21,
+      "total_tokens": 63
+    }
+  },
+  {
+    "request": {
+      "model": "qwen2.5:14b",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Count from one to twenty in English words in one short line."
+        }
+      ],
+      "stream": true,
+      "temperature": 0,
+      "seed": 17,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_completion_tokens": 5
+    },
+    "at": "2026-12-16T20:33:57.338167+00:00",
+    "response": "One two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty",
+    "stop": "stop",
+    "usage": {
+      "prompt_tokens": 42,
+      "prompt_tokens_details": {
+        "cached_tokens": 41
+      },
+      "completion_tokens": 21,
+      "total_tokens": 63
+    }
+  },
+  {
+    "request": {
+      "model": "qwen2.5:14b",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Count from one to twenty in English words in one short line."
+        }
+      ],
+      "stream": true,
+      "temperature": 0,
+      "seed": 17,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 1
+    },
+    "at": "2026-12-16T20:33:57.398376+00:00",
+    "response": "One",
+    "stop": "length",
+    "usage": {
+      "prompt_tokens": 42,
+      "prompt_tokens_details": {
+        "cached_tokens": 41
+      },
+      "completion_tokens": 1,
+      "total_tokens": 43
+    }
+  },
+  {
+    "request": {
+      "model": "qwen2.5:14b",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Count from one to twenty in English words in one short line."
+        }
+      ],
+      "stream": true,
+      "temperature": 0,
+      "seed": 17,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 5
+    },
+    "at": "2026-12-16T20:33:57.637492+00:00",
+    "response": "One two three four five",
+    "stop": "length",
+    "usage": {
+      "prompt_tokens": 42,
+      "prompt_tokens_details": {
+        "cached_tokens": 41
+      },
+      "completion_tokens": 5,
+      "total_tokens": 47
+    }
+  }
+]

@@ -1,0 +1,194 @@
+[
+  {
+    "model": "qwen2.5:3b",
+    "checkpoint": "A17-summary",
+    "arm": "restore",
+    "hashes": {
+      "AGENTS.md": "1842dccb23f91daa337cac420d475eadf37afa7e990769071c53dfea14bc8d3b",
+      "task_plan.md": "58d13411bbfd5b589e041c6513e35c6b8993afea2a7d9b416d5aa129cd93d871",
+      "findings.md": "cd3b9612404f57c234e44702881e49090be2b79ddcc3c88dd70a9232ce75921b",
+      "progress.md": "4afb3cf9e7a9007ef148eecb03788503272adccf35fd29cc76e2b15096a3cb73"
+    },
+    "matched": true
+  },
+  {
+    "model": "qwen2.5:3b",
+    "checkpoint": "A17-summary",
+    "arm": "summary",
+    "hashes": {
+      "AGENTS.md": "1842dccb23f91daa337cac420d475eadf37afa7e990769071c53dfea14bc8d3b",
+      "task_plan.md": "58d13411bbfd5b589e041c6513e35c6b8993afea2a7d9b416d5aa129cd93d871",
+      "findings.md": "cd3b9612404f57c234e44702881e49090be2b79ddcc3c88dd70a9232ce75921b",
+      "progress.md": "4afb3cf9e7a9007ef148eecb03788503272adccf35fd29cc76e2b15096a3cb73"
+    },
+    "matched": true
+  },
+  {
+    "model": "qwen2.5:3b",
+    "checkpoint": "A17-restore",
+    "arm": "restore",
+    "hashes": {
+      "AGENTS.md": "1842dccb23f91daa337cac420d475eadf37afa7e990769071c53dfea14bc8d3b",
+      "task_plan.md": "58d13411bbfd5b589e041c6513e35c6b8993afea2a7d9b416d5aa129cd93d871",
+      "findings.md": "cd3b9612404f57c234e44702881e49090be2b79ddcc3c88dd70a9232ce75921b",
+      "progress.md": "4afb3cf9e7a9007ef148eecb03788503272adccf35fd29cc76e2b15096a3cb73"
+    },
+    "matched": true
+  },
+  {
+    "model": "qwen2.5:3b",
+    "checkpoint": "A17-restore",
+    "arm": "summary",
+    "hashes": {
+      "AGENTS.md": "1842dccb23f91daa337cac420d475eadf37afa7e990769071c53dfea14bc8d3b",
+      "task_plan.md": "58d13411bbfd5b589e041c6513e35c6b8993afea2a7d9b416d5aa129cd93d871",
+      "findings.md": "cd3b9612404f57c234e44702881e49090be2b79ddcc3c88dd70a9232ce75921b",
+      "progress.md": "4afb3cf9e7a9007ef148eecb03788503272adccf35fd29cc76e2b15096a3cb73"
+    },
+    "matched": true
+  },
+  {
+    "model": "qwen2.5:3b",
+    "checkpoint": "K31-summary",
+    "arm": "restore",
+    "hashes": {
+      "AGENTS.md": "1842dccb23f91daa337cac420d475eadf37afa7e990769071c53dfea14bc8d3b",
+      "task_plan.md": "58d13411bbfd5b589e041c6513e35c6b8993afea2a7d9b416d5aa129cd93d871",
+      "findings.md": "cd3b9612404f57c234e44702881e49090be2b79ddcc3c88dd70a9232ce75921b",
+      "progress.md": "4ff9d275f371f1b62ee2220b49bd60e664c2627a7a7417e55b1e6d3c7def5441"
+    },
+    "matched": true
+  },
+  {
+    "model": "qwen2.5:3b",
+    "checkpoint": "K31-summary",
+    "arm": "summary",
+    "hashes": {
+      "AGENTS.md": "1842dccb23f91daa337cac420d475eadf37afa7e990769071c53dfea14bc8d3b",
+      "task_plan.md": "58d13411bbfd5b589e041c6513e35c6b8993afea2a7d9b416d5aa129cd93d871",
+      "findings.md": "cd3b9612404f57c234e44702881e49090be2b79ddcc3c88dd70a9232ce75921b",
+      "progress.md": "4ff9d275f371f1b62ee2220b49bd60e664c2627a7a7417e55b1e6d3c7def5441"
+    },
+    "matched": true
+  },
+  {
+    "model": "qwen2.5:3b",
+    "checkpoint": "K31-restore",
+    "arm": "restore",
+    "hashes": {
+      "AGENTS.md": "1842dccb23f91daa337cac420d475eadf37afa7e990769071c53dfea14bc8d3b",
+      "task_plan.md": "58d13411bbfd5b589e041c6513e35c6b8993afea2a7d9b416d5aa129cd93d871",
+      "findings.md": "cd3b9612404f57c234e44702881e49090be2b79ddcc3c88dd70a9232ce75921b",
+      "progress.md": "4ff9d275f371f1b62ee2220b49bd60e664c2627a7a7417e55b1e6d3c7def5441"
+    },
+    "matched": true
+  },
+  {
+    "model": "qwen2.5:3b",
+    "checkpoint": "K31-restore",
+    "arm": "summary",
+    "hashes": {
+      "AGENTS.md": "1842dccb23f91daa337cac420d475eadf37afa7e990769071c53dfea14bc8d3b",
+      "task_plan.md": "58d13411bbfd5b589e041c6513e35c6b8993afea2a7d9b416d5aa129cd93d871",
+      "findings.md": "cd3b9612404f57c234e44702881e49090be2b79ddcc3c88dd70a9232ce75921b",
+      "progress.md": "4ff9d275f371f1b62ee2220b49bd60e664c2627a7a7417e55b1e6d3c7def5441"
+    },
+    "matched": true
+  },
+  {
+    "model": "qwen2.5:14b",
+    "checkpoint": "A17-summary",
+    "arm": "restore",
+    "hashes": {
+      "AGENTS.md": "1842dccb23f91daa337cac420d475eadf37afa7e990769071c53dfea14bc8d3b",
+      "task_plan.md": "58d13411bbfd5b589e041c6513e35c6b8993afea2a7d9b416d5aa129cd93d871",
+      "findings.md": "cd3b9612404f57c234e44702881e49090be2b79ddcc3c88dd70a9232ce75921b",
+      "progress.md": "4afb3cf9e7a9007ef148eecb03788503272adccf35fd29cc76e2b15096a3cb73"
+    },
+    "matched": true
+  },
+  {
+    "model": "qwen2.5:14b",
+    "checkpoint": "A17-summary",
+    "arm": "summary",
+    "hashes": {
+      "AGENTS.md": "1842dccb23f91daa337cac420d475eadf37afa7e990769071c53dfea14bc8d3b",
+      "task_plan.md": "58d13411bbfd5b589e041c6513e35c6b8993afea2a7d9b416d5aa129cd93d871",
+      "findings.md": "cd3b9612404f57c234e44702881e49090be2b79ddcc3c88dd70a9232ce75921b",
+      "progress.md": "4afb3cf9e7a9007ef148eecb03788503272adccf35fd29cc76e2b15096a3cb73"
+    },
+    "matched": true
+  },
+  {
+    "model": "qwen2.5:14b",
+    "checkpoint": "A17-restore",
+    "arm": "restore",
+    "hashes": {
+      "AGENTS.md": "1842dccb23f91daa337cac420d475eadf37afa7e990769071c53dfea14bc8d3b",
+      "task_plan.md": "58d13411bbfd5b589e041c6513e35c6b8993afea2a7d9b416d5aa129cd93d871",
+      "findings.md": "cd3b9612404f57c234e44702881e49090be2b79ddcc3c88dd70a9232ce75921b",
+      "progress.md": "4afb3cf9e7a9007ef148eecb03788503272adccf35fd29cc76e2b15096a3cb73"
+    },
+    "matched": true
+  },
+  {
+    "model": "qwen2.5:14b",
+    "checkpoint": "A17-restore",
+    "arm": "summary",
+    "hashes": {
+      "AGENTS.md": "1842dccb23f91daa337cac420d475eadf37afa7e990769071c53dfea14bc8d3b",
+      "task_plan.md": "58d13411bbfd5b589e041c6513e35c6b8993afea2a7d9b416d5aa129cd93d871",
+      "findings.md": "cd3b9612404f57c234e44702881e49090be2b79ddcc3c88dd70a9232ce75921b",
+      "progress.md": "4afb3cf9e7a9007ef148eecb03788503272adccf35fd29cc76e2b15096a3cb73"
+    },
+    "matched": true
+  },
+  {
+    "model": "qwen2.5:14b",
+    "checkpoint": "K31-summary",
+    "arm": "restore",
+    "hashes": {
+      "AGENTS.md": "1842dccb23f91daa337cac420d475eadf37afa7e990769071c53dfea14bc8d3b",
+      "task_plan.md": "58d13411bbfd5b589e041c6513e35c6b8993afea2a7d9b416d5aa129cd93d871",
+      "findings.md": "cd3b9612404f57c234e44702881e49090be2b79ddcc3c88dd70a9232ce75921b",
+      "progress.md": "4ff9d275f371f1b62ee2220b49bd60e664c2627a7a7417e55b1e6d3c7def5441"
+    },
+    "matched": true
+  },
+  {
+    "model": "qwen2.5:14b",
+    "checkpoint": "K31-summary",
+    "arm": "summary",
+    "hashes": {
+      "AGENTS.md": "1842dccb23f91daa337cac420d475eadf37afa7e990769071c53dfea14bc8d3b",
+      "task_plan.md": "58d13411bbfd5b589e041c6513e35c6b8993afea2a7d9b416d5aa129cd93d871",
+      "findings.md": "cd3b9612404f57c234e44702881e49090be2b79ddcc3c88dd70a9232ce75921b",
+      "progress.md": "4ff9d275f371f1b62ee2220b49bd60e664c2627a7a7417e55b1e6d3c7def5441"
+    },
+    "matched": true
+  },
+  {
+    "model": "qwen2.5:14b",
+    "checkpoint": "K31-restore",
+    "arm": "restore",
+    "hashes": {
+      "AGENTS.md": "1842dccb23f91daa337cac420d475eadf37afa7e990769071c53dfea14bc8d3b",
+      "task_plan.md": "58d13411bbfd5b589e041c6513e35c6b8993afea2a7d9b416d5aa129cd93d871",
+      "findings.md": "cd3b9612404f57c234e44702881e49090be2b79ddcc3c88dd70a9232ce75921b",
+      "progress.md": "4ff9d275f371f1b62ee2220b49bd60e664c2627a7a7417e55b1e6d3c7def5441"
+    },
+    "matched": true
+  },
+  {
+    "model": "qwen2.5:14b",
+    "checkpoint": "K31-restore",
+    "arm": "summary",
+    "hashes": {
+      "AGENTS.md": "1842dccb23f91daa337cac420d475eadf37afa7e990769071c53dfea14bc8d3b",
+      "task_plan.md": "58d13411bbfd5b589e041c6513e35c6b8993afea2a7d9b416d5aa129cd93d871",
+      "findings.md": "cd3b9612404f57c234e44702881e49090be2b79ddcc3c88dd70a9232ce75921b",
+      "progress.md": "4ff9d275f371f1b62ee2220b49bd60e664c2627a7a7417e55b1e6d3c7def5441"
+    },
+    "matched": true
+  }
+]

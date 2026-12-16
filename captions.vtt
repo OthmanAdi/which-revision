@@ -1,0 +1,114 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.010
+My agent told me to ship this.
+
+2
+00:00:02.040 --> 00:00:02.910
+Would you?
+
+3
+00:00:02.940 --> 00:00:03.590
+Look.
+
+4
+00:00:03.620 --> 00:00:05.590
+The check passed at 9:15.
+
+5
+00:00:05.620 --> 00:00:07.670
+I changed the file at 9:40.
+
+6
+00:00:07.700 --> 00:00:08.690
+See that gap?
+
+7
+00:00:08.720 --> 00:00:10.770
+The second check never finished.
+
+8
+00:00:10.800 --> 00:00:13.310
+This is why I built
+Planning with Files.
+
+9
+00:00:13.340 --> 00:00:15.410
+I wanted to know what
+my agent would remember
+
+10
+00:00:15.440 --> 00:00:18.050
+when the conversation
+got cut down to a summary.
+
+11
+00:00:18.080 --> 00:00:21.530
+So I took the exact same
+checkpoint and tried it twice.
+
+12
+00:00:21.560 --> 00:00:23.530
+First time, it told me to ship.
+
+13
+00:00:23.560 --> 00:00:26.370
+Second time, I gave it
+the plan and the progress log.
+
+14
+00:00:26.400 --> 00:00:28.610
+Now it could tell me
+which version passed
+
+15
+00:00:28.640 --> 00:00:30.350
+and which check stopped.
+
+16
+00:00:30.380 --> 00:00:31.810
+Did that work every time?
+
+17
+00:00:31.840 --> 00:00:32.470
+No.
+
+18
+00:00:32.500 --> 00:00:34.230
+Once, all it said was…
+
+19
+00:00:34.260 --> 00:00:35.090
+“OK.”
+
+20
+00:00:35.120 --> 00:00:36.990
+So I ran the check myself.
+
+21
+00:00:37.020 --> 00:00:37.790
+There you go.
+
+22
+00:00:37.820 --> 00:00:39.510
+The README is out of date.
+
+23
+00:00:39.540 --> 00:00:42.050
+Try this line in your AGENTS.md.
+
+24
+00:00:42.080 --> 00:00:44.910
+Identify the revision
+each check covered.
+
+25
+00:00:45.800 --> 00:00:49.900
+Qwen2.5 14B named both results in
+2 of 4 replays alone and 3 of 4 with notes.
+
+26
+00:00:49.900 --> 00:00:54.000
+It explicitly held release in 4 of 4 alone
+and 3 of 4 with notes. No handoff was complete.
