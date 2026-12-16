@@ -1,0 +1,3 @@
+# Supplement recorded after Phase 1 and before replay
+
+Unmatched summaries varied despite fixed request options. Reuse all four real host summaries. For each original JSONL session copy the exact byte prefix through its compaction record into a fresh isolated session file. Launch Pi twice on that prefix, once passive, once with /plan-execute. Alternate order. Do not edit the summary or reuse either answer. Compare final requests after replacing only the temporary directory path. Require the only added message to be the PWF plan and progress. Score the same eight criteria blind. No new compactions counted. These are exploratory replays, with no causal generalization. Keep phase one visible. A replay without comparable input must be reported.

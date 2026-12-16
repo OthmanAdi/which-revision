@@ -1,0 +1,14 @@
+{
+  "packageCommit": "15109ceb006076635ef57e136848e822b07661b7",
+  "utc": "2026-12-16T19:58:09.557891+00:00",
+  "independentCopy": [
+    "original .pi/skills/planning-with-files/README.md is current for package version 3.33.0 exit 0",
+    "changed .pi/skills/planning-with-files/README.md is stale for package version 3.33.0: exit 1"
+  ],
+  "filmCheck": {
+    "utc": "2026-12-16T19:57:50.493Z",
+    "command": "python scripts/build-npm-readme.py --check",
+    "status": 1,
+    "line": ".pi/skills/planning-with-files/README.md is stale for package version 3.33.0:"
+  }
+}
